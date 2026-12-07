@@ -1,0 +1,13 @@
+# Publish the skill and distribution files only.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/skills/
+/skills/*
+!/skills/canvas-coursework/
+/skills/canvas-coursework/*
+!/skills/canvas-coursework/SKILL.md
+!/skills/canvas-coursework/agents/
+/skills/canvas-coursework/agents/*
+!/skills/canvas-coursework/agents/openai.yaml

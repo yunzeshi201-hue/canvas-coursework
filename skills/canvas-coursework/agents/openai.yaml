@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canvas 课程作业"
+  short_description: "从 Canvas 读题、准备资料和大纲，核对提交文件与回执"
+  default_prompt: "用 $canvas-coursework 打开我指定的作业，按评分标准帮我查资料、列大纲，先给我看。"
